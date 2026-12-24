@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+# Your audio and results stay out of the repository
+*.wav
+*.flac
+*.mp3
+*.mid
+chords.json
